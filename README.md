@@ -40,7 +40,7 @@ This project was built as part of the freeCodeCamp Full Stack Developer Curricul
 
 Live Demo
 
-"View Live Project" (https://shaiksajida124.github.io/Regex_Sandbox/)
+[View Live Project](https://shaiksajida124.github.io/Regex_Sandbox/)
 
 Author
 
